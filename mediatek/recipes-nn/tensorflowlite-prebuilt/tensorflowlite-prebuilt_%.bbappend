@@ -1,1 +1,0 @@
-RPROVIDES:${PN} += "tensorflow-lite"

@@ -2,6 +2,6 @@
 RDEPENDS:${PN} += " \
     mali-gpu-driver \
     mali-gpu-udev-rules \
-    libmali0 \
+    libmali \
     opencl-icd-loader \
 "

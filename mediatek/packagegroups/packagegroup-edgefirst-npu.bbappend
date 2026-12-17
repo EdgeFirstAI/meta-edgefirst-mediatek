@@ -1,2 +1,3 @@
-# NeuroPilot: the APU firmware, driver, middleware and tools.
-RDEPENDS:${PN} += "packagegroup-rity-mtk-neuropilot"
+# NeuroPilot: the APU middleware and tools and the Neuron runtime. The APU
+# firmware and kernel driver come from the machine configuration.
+RDEPENDS:${PN} += "mtk-apusys-middleware mtk-apusys-tools neuropilot-bin"
